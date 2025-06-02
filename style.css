@@ -1,0 +1,195 @@
+/* Overall Page Styles */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* Header & Navigation */
+header {
+    background-color: #f4f4f4;
+    padding: 1rem 0;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    color: #333;
+}
+
+header nav ul {
+    padding: 0;
+    list-style: none;
+}
+
+header nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+header nav ul li a {
+    text-decoration: none;
+    color: #555;
+    font-weight: bold;
+}
+
+header nav ul li a:hover {
+    color: #007bff;
+}
+
+/* Main Content Area */
+main {
+    padding: 20px;
+}
+
+/* Sections */
+section {
+    padding: 20px 0;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #eee;
+}
+
+section:last-of-type {
+    border-bottom: none;
+}
+
+section h2 {
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+section h3 {
+    font-size: 1.5rem;
+    color: #444;
+    margin-bottom: 10px;
+}
+
+/* Hero Section */
+#hero {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #e9ecef;
+}
+
+#hero h2 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
+
+#hero p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+/* Buttons */
+button, a[href="#servicos"] {
+    display: inline-block;
+    background-color: #007bff;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover, a[href="#servicos"]:hover {
+    background-color: #0056b3;
+}
+
+/* Services Section */
+#servicos div {
+    margin-bottom: 20px;
+    padding: 15px;
+    background-color: #f9f9f9;
+    border-radius: 5px;
+}
+
+/* About Us Section */
+#sobre-nos {
+    text-align: center;
+}
+
+/* Google Reviews Section */
+#google-reviews {
+    text-align: center;
+    font-size: 1.1rem;
+}
+
+#google-reviews p {
+    color: #555;
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+footer h3 {
+    color: #f4f4f4;
+    font-size: 1.2rem;
+    margin-bottom: 5px;
+}
+
+footer section {
+    border-bottom: none; /* Remove bottom border for sections within footer */
+    margin-bottom: 10px;
+    padding: 10px 0;
+}
+
+footer p:last-of-type { /* Copyright */
+    font-size: 0.9rem;
+    color: #ccc;
+    margin-top: 20px;
+}
+
+/* Basic Responsive Design */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2rem;
+    }
+
+    header nav ul li {
+        display: block;
+        margin: 10px 0;
+    }
+
+    section h2 {
+        font-size: 1.8rem;
+    }
+
+    #hero h2 {
+        font-size: 1.8rem;
+    }
+
+    #hero p {
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    header h1 {
+        font-size: 1.8rem;
+    }
+    section h2 {
+        font-size: 1.5rem;
+    }
+    section h3 {
+        font-size: 1.2rem;
+    }
+}
