@@ -1,0 +1,17 @@
+INSTRUÇÕES DE INSTALAÇÃO DO TESSERACT (OCR)
+==============================================
+
+Este programa utiliza o Tesseract OCR para ler PDFs digitalizados (imagens).
+Para que o OCR funcione corretamente e o programa seja "completo", você tem duas opções:
+
+OPÇÃO 1: Instalação no Sistema (Recomendado)
+1. Baixe o instalador do Tesseract para Windows: https://github.com/UB-Mannheim/tesseract/wiki
+2. Instale e certifique-se de que o caminho de instalação foi adicionado ao PATH do Windows.
+
+OPÇÃO 2: Modo Portátil (Local)
+1. Baixe uma versão portátil do Tesseract.
+2. Crie uma pasta chamada `tesseract` dentro da pasta deste programa.
+3. Coloque os arquivos do Tesseract (incluindo `tesseract.exe`) dentro dessa pasta.
+   O programa buscará automaticamente em `./tesseract/tesseract.exe`.
+
+Se o Tesseract não for encontrado, o programa continuará funcionando, mas não conseguirá ler PDFs que são apenas imagens (escaneados).
