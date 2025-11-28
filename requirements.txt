@@ -1,0 +1,8 @@
+pdfplumber
+pandas
+openpyxl
+pytesseract
+Pillow
+thefuzz
+dateparser
+pypdf
