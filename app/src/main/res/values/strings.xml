@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Auto Restarter</string>
+    <string name="restart_interval_title">Intervalo de Reinício</string>
+    <string name="hours_hint">Horas</string>
+    <string name="minutes_hint">Minutos</string>
+    <string name="btn_start">Iniciar Timer</string>
+    <string name="btn_stop">Parar Timer</string>
+    <string name="status_stopped">Status: Parado</string>
+    <string name="status_running">Reinício em: %s</string>
+    <string name="accessibility_permission_title">Permissão Necessária</string>
+    <string name="accessibility_permission_desc">Este aplicativo precisa do Serviço de Acessibilidade para abrir o menu de energia automaticamente. Por favor, ative-o nas configurações.</string>
+    <string name="go_to_settings">Ir para Configurações</string>
+    <string name="notification_channel_name">Serviço de Timer</string>
+    <string name="notification_title">Auto Restarter Ativo</string>
+    <string name="notification_content">O dispositivo será reiniciado em breve.</string>
+    <string name="error_invalid_input">Por favor, insira um tempo válido.</string>
+    <string name="warning_root">Nota: Este app abrirá o menu de energia. Você precisará confirmar o reinício.</string>
+</resources>
